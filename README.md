@@ -8,7 +8,7 @@ Every sentence of all 15 entries was classified by an LLM (Claude) against a doc
 rubric — see the `Capitalism_Encyclopedias_Full_Workbook.xlsx` workbook for the full
 sentence-by-sentence detail, methodology notes, and source provenance.
 
-## Charts (open in browser)
+## Charts (open in browser) 
 
 - **[Ideological leaning by source](https://econchrisclarke.github.io/capitalism-encyclopedia-bias/capitalism_leaning_by_source.html)** — each source's Neutral / Support / Critical word-count share, stacked.
 - **[Support-minus-Critical index](https://econchrisclarke.github.io/capitalism-encyclopedia-bias/capitalism_support_minus_critical_index.html)** — each source's Support share minus its Critical share, as a single index (positive = net supportive, negative = net critical, zero = balanced).

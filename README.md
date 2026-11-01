@@ -2,7 +2,7 @@
 
 Comparing how 15 different encyclopedias and reference works treat their "Capitalism"
 entry: how much of each entry's own prose is Neutral (descriptive, no stance), Support
-(pro-capitalism argument), or Critical (anti-capitalism argument or endorsed critique).
+(pro-capitalism argument), or Critical (anti-capitalism argument or endorsed critique). 
 
 Every sentence of all 15 entries was classified by an LLM (Claude) against a documented
 rubric — see the `Capitalism_Encyclopedias_Full_Workbook.xlsx` workbook for the full
